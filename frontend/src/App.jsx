@@ -18,7 +18,7 @@ function App() {
       .catch((err) => console.error(err));
   }, []);
 
-  // ฟังก์ชันเรียก API คำนวณ
+  // ฟังก์ชันเรียก API คำนวณ ผลลัพธ์จะถูกเก็บใน state `result`
   const calculate = async () => {
     try {
       const res = await axios.post("/api/calc", {
