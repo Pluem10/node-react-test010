@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
-// API ทดสอบ
+// API ทดสอบ หน้าแรก
 app.get("/api/hello", (req, res) => {
   res.json({ message: "Hello from backend API!" });
 });

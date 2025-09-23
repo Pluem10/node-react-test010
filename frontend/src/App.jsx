@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
-
+// functional component App
 function App() {
   const [message, setMessage] = useState("");
 
@@ -18,7 +18,7 @@ function App() {
       .catch((err) => console.error(err));
   }, []);
 
-  // ฟังก์ชันเรียก API คำนวณ ผลลัพธ์จะถูกเก็บใน state `result`
+  // ฟังก์ชันเรียก API คำนวณ ผลลัพธ์จะถูกเก็บใน
   const calculate = async () => {
     try {
       const res = await axios.post("/api/calc", {
